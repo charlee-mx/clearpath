@@ -42,6 +42,8 @@ def build_page(template: pathlib.Path, output: pathlib.Path, chart: pathlib.Path
         "__CAROUSEL_6_B64__": data_uri(ASSETS / "carousel-6.png", "image/png"),
         "__CAROUSEL_7_B64__": data_uri(ASSETS / "carousel-7.png", "image/png"),
         "__ABOUT_CARLOS_B64__": data_uri(ASSETS / "about-carlos.jpg", "image/jpeg"),
+        "__PLAY_BADGE_EN_B64__": data_uri(ASSETS / "play-badge-en.png", "image/png"),
+        "__PLAY_BADGE_ES_B64__": data_uri(ASSETS / "play-badge-es.png", "image/png"),
     }
     html = template.read_text(encoding="utf-8")
     for key, val in subs.items():

@@ -465,6 +465,15 @@ p { margin: 0 0 1em; }
 
 .price-card .ticks { margin: 1.2em 0 0.4em; }
 
+/* ---------- field app / Google Play badge ---------- */
+.play-badge {
+  display: block;
+  height: 56px;
+  width: auto;
+  transition: opacity .2s ease;
+}
+.play-badge:hover { opacity: .85; }
+
 /* ---------- about ---------- */
 .about-grid {
   display: grid;
